@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Study Assets Hub — Learn Without Limits</title>
+<style>
+:root{--bg:#0b0b0d;--panel:#151518;--panel2:#1d1d22;--text:#f5f5f5;--muted:#a4a4ad;--line:#2b2b31;--accent:#d6ff3f}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}.topbar{height:72px;display:flex;align-items:center;justify-content:space-between;padding:0 5.5%;background:#09090a;border-bottom:1px solid #252529;position:sticky;top:0;z-index:5}
+.logo{font-weight:900;letter-spacing:-1px;font-size:20px}.logo b{color:var(--accent)}.nav{display:flex;gap:27px;font-size:12px;letter-spacing:1.4px;text-transform:uppercase;color:#c7c7cd}.nav a:hover{color:var(--accent)}.account{border:1px solid #55555c;padding:10px 15px;font-size:11px;letter-spacing:1px;text-transform:uppercase}
+.hero{min-height:570px;position:relative;display:flex;align-items:flex-end;overflow:hidden;background:linear-gradient(90deg,#070709 0%,rgba(7,7,9,.9) 32%,rgba(7,7,9,.25) 100%),linear-gradient(0deg,#0b0b0d 0%,transparent 50%),radial-gradient(ellipse at 75% 35%,#46521e 0%,#1d2630 28%,#101015 66%)}
+.hero:after{content:"";position:absolute;right:9%;top:10%;width:38%;height:75%;border:1px solid #d6ff3f35;transform:skew(-8deg);background:linear-gradient(135deg,#d6ff3f18,transparent 60%);box-shadow:0 0 100px #d6ff3f12}
+.hero-inner{position:relative;z-index:1;padding:70px 8% 76px;max-width:760px}.eyebrow{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--accent);font-weight:bold}.hero h1{font-size:clamp(42px,6vw,76px);line-height:.98;letter-spacing:-3px;margin:18px 0}.hero p{color:#c2c2c8;line-height:1.7;max-width:480px;font-size:15px}.actions{display:flex;gap:12px;margin-top:27px;flex-wrap:wrap}.btn{padding:15px 22px;background:var(--accent);color:#111;font-weight:800;font-size:11px;letter-spacing:1.2px;text-transform:uppercase;border:0;cursor:pointer}.btn.secondary{background:transparent;border:1px solid #777;color:white}
+.wrap{max-width:1300px;margin:auto;padding:0 5.5%}.section{padding:54px 0 10px}.section-title{display:flex;justify-content:space-between;align-items:end;margin-bottom:20px;gap:15px}.section-title h2{font-size:25px;letter-spacing:-.5px;margin:0;text-transform:uppercase}.section-title span{font-size:10px;letter-spacing:2px;color:var(--accent);text-transform:uppercase}
+.feature-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:14px}.feature{min-height:270px;position:relative;overflow:hidden;padding:26px;display:flex;align-items:flex-end;background:linear-gradient(0deg,#08080a,transparent 85%),radial-gradient(circle at 80% 15%,#62732a,#273127 38%,#17171c 72%);border:1px solid var(--line)}.feature:nth-child(2){background:linear-gradient(0deg,#08080a,transparent 85%),radial-gradient(circle at 80% 15%,#285b70,#1a2c38 40%,#17171c 75%)}.feature:before{content:"";position:absolute;right:8%;top:12%;width:140px;height:140px;border:1px solid #ffffff30;border-radius:50%;box-shadow:0 0 0 22px #ffffff08,0 0 0 44px #ffffff05}.feature-content{position:relative;z-index:1}.feature small{color:var(--accent);letter-spacing:2px;text-transform:uppercase;font-size:10px}.feature h3{font-size:26px;margin:9px 0}.feature p{color:#c4c4ca;font-size:13px;max-width:400px;line-height:1.5;margin:0}
+.board-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.tile{background:var(--panel);border:1px solid var(--line);padding:22px;min-height:130px;transition:.2s}.tile:hover{border-color:var(--accent);transform:translateY(-3px)}.tile .symbol{font-size:25px;margin-bottom:14px}.tile h3{font-size:15px;margin:0 0 6px}.tile p{font-size:12px;color:var(--muted);margin:0}
+.class-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.class{background:linear-gradient(145deg,#202025,#111114);border:1px solid var(--line);padding:22px;min-height:180px;position:relative;overflow:hidden}.class strong{font-size:42px;color:#fff;letter-spacing:-2px}.class p{font-size:11px;letter-spacing:1px;color:var(--muted);text-transform:uppercase}.class em{position:absolute;right:18px;bottom:14px;font-style:normal;font-size:32px;color:#ffffff12}
+.resource-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.resource{background:var(--panel);padding:20px;border:1px solid var(--line);display:flex;gap:14px}.resource .ico{font-size:24px}.resource h3{font-size:14px;margin:2px 0 7px}.resource p{font-size:12px;line-height:1.5;color:var(--muted);margin:0}
+.premium{margin:55px 0;background:linear-gradient(105deg,#d6ff3f,#a9ce25);color:#10110a;padding:32px;display:flex;justify-content:space-between;align-items:center;gap:20px}.premium h2{font-size:28px;margin:0 0 8px;text-transform:uppercase}.premium p{font-size:13px;margin:0;max-width:550px;line-height:1.5}.premium .btn{background:#10110a;color:#fff}
+footer{border-top:1px solid var(--line);padding:28px 5.5%;display:flex;justify-content:space-between;gap:20px;color:#777;font-size:11px;letter-spacing:.5px}
+@media(max-width:760px){.topbar{height:62px;padding:0 5%}.nav{display:none}.hero{min-height:520px}.hero-inner{padding:55px 7%}.hero:after{right:-12%;width:60%;opacity:.5}.feature-grid{grid-template-columns:1fr}.feature{min-height:220px}.board-grid,.class-grid{grid-template-columns:repeat(2,1fr)}.resource-grid{grid-template-columns:1fr}.premium{align-items:flex-start;flex-direction:column}.section-title h2{font-size:20px}footer{flex-direction:column}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <a class="logo" href="#">STUDY <b>ASSETS</b> HUB</a>
+  <nav class="nav"><a href="#boards">Boards</a><a href="#classes">Classes</a><a href="#resources">Resources</a><a href="#premium">Membership</a></nav>
+  <a class="account" href="#account" onclick="alert('Student account feature is coming soon.')">Student Login</a>
+</header>
+<section class="hero">
+  <div class="hero-inner">
+    <div class="eyebrow">The student resource destination</div>
+    <h1>YOUR NEXT<br>LEVEL STARTS<br>WITH STUDY.</h1>
+    <p>One destination for board-wise study material, chapter notes, previous-year papers and focused exam practice.</p>
+    <div class="actions"><a class="btn" href="#boards">Explore Materials&nbsp; ↗</a><a class="btn secondary" href="#classes">Choose Your Class</a></div>
+  </div>
+</section>
+<main class="wrap">
+  <section class="section">
+    <div class="section-title"><h2>Featured Learning</h2><span>Discover · Prepare · Excel</span></div>
+    <div class="feature-grid">
+      <article class="feature"><div class="feature-content"><small>Featured collection</small><h3>Board Exam Essentials</h3><p>Curated revision resources, important concepts and practice material for exam preparation.</p></div></article>
+      <article class="feature"><div class="feature-content"><small>Practice zone</small><h3>Test Your Preparation</h3><p>Build confidence with sample papers and mock tests.</p></div></article>
+    </div>
+  </section>
+  <section class="section" id="boards">
+    <div class="section-title"><h2>Select Your Board</h2><span>Find your curriculum ↗</span></div>
+    <div class="board-grid">
+      <article class="tile"><div class="symbol">🏫</div><h3>CGBSE</h3><p>Chhattisgarh Board</p></article>
+      <article class="tile"><div class="symbol">📘</div><h3>CBSE</h3><p>Central Board</p></article>
+      <article class="tile"><div class="symbol">📗</div><h3>MP Board</h3><p>Madhya Pradesh Board</p></article>
+      <article class="tile"><div class="symbol">🌐</div><h3>More Boards</h3><p>Explore other boards</p></article>
+    </div>
+  </section>
+  <section class="section" id="classes">
+    <div class="section-title"><h2>Choose Your Class</h2><span>Classes 9–12</span></div>
+    <div class="class-grid">
+      <article class="class"><strong>09</strong><p>Class Nine</p><em>↗</em></article>
+      <article class="class"><strong>10</strong><p>Class Ten · Board Focus</p><em>↗</em></article>
+      <article class="class"><strong>11</strong><p>Class Eleven</p><em>↗</em></article>
+      <article class="class"><strong>12</strong><p>Class Twelve · Board Focus</p><em>↗</em></article>
+    </div>
+  </section>
+  <section class="section" id="resources">
+    <div class="section-title"><h2>Explore Resources</h2><span>Your study library</span></div>
+    <div class="resource-grid">
+      <article class="resource"><div class="ico">📚</div><div><h3>Chapter-wise Notes</h3><p>Clear notes arranged subject by subject and chapter by chapter.</p></div></article>
+      <article class="resource"><div class="ico">📄</div><div><h3>Previous Year Papers</h3><p>Past papers to understand question patterns and practise.</p></div></article>
+      <article class="resource"><div class="ico">⭐</div><div><h3>Important Questions</h3><p>Useful revision questions with organised answers.</p></div></article>
+      <article class="resource"><div class="ico">🧠</div><div><h3>Mock Tests</h3><p>Practice tests to check your understanding.</p></div></article>
+      <article class="resource"><div class="ico">➗</div><div><h3>Formula Sheets</h3><p>Quick-reference sheets for fast revision.</p></div></article>
+      <article class="resource"><div class="ico">⬇️</div><div><h3>PDF Library</h3><p>Downloadable resources for learning offline.</p></div></article>
+    </div>
+  </section>
+  <section class="premium" id="premium"><div><h2>Go Further With Premium.</h2><p>Unlock expanded question banks, complete practice collections and extra learning resources. Core study resources remain accessible for free.</p></div><a class="btn" href="#" onclick="alert('Premium plans and payment will be connected in a future version.')">Explore Membership ↗</a></section>
+</main>
+<footer><span>© 2026 STUDY ASSETS HUB</span><span>LEARN BETTER. PREPARE SMARTER.</span></footer>
+</body></html>
